@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Voting Website</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <header>
+    <h1>VoteNow</h1>
+  </header>
+
+  <div class="container">
+    <div class="candidate-grid">
+      <div class="candidate-card">
+        <img src="https://i.pinimg.com/736x/0c/b5/a4/0cb5a4c54ecd6475f559a07066cb1e87.jpg" alt="Candidate 1">
+        <div class="candidate-info">
+          <h3>Candidate A</h3>
+          <p>Focus: Education & Youth Empowerment</p>
+          <button class="vote-btn" onclick="vote('A')">Vote</button>
+        </div>
+      </div>
+
+      <div class="candidate-card">
+        <img src="https://i.pinimg.com/1200x/9f/3b/da/9f3bda1b6a718e32c962bb2f59b19d39.jpg" alt="Candidate 2">
+        <div class="candidate-info">
+          <h3>Candidate B</h3>
+          <p>Focus: Environment & Sustainability</p>
+          <button class="vote-btn" onclick="vote('B')">Vote</button>
+        </div>
+      </div>
+
+      <div class="candidate-card">
+        <img src="https://i.pinimg.com/1200x/73/e0/ab/73e0abad49b666dd9acb0fc5c3fbb083.jpg" alt="Candidate 3">
+        <div class="candidate-info">
+          <h3>Candidate C</h3>
+          <p>Focus: Technology & Innovation</p>
+          <button class="vote-btn" onclick="vote('C')">Vote</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="results">
+      <h2>Live Vote Count</h2>
+      <div class="vote-counts">
+        <div class="count-box">Candidate A: <span id="countA">0</span> votes</div>
+        <div class="count-box">Candidate B: <span id="countB">0</span> votes</div>
+        <div class="count-box">Candidate C: <span id="countC">0</span> votes</div>
+      </div>
+    </div>
+  </div>  
+</body>
+</html>

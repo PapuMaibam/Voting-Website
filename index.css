@@ -1,0 +1,140 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #a9c0f5, #73c6f6);
+  color: #fff;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+}
+
+header {
+  width: 100%;
+  text-align: center;
+  padding: 25px;
+  background: rgba(23, 8, 24, 0.906);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+header h1 {
+  font-size: 28px;
+  background: linear-gradient(90deg, #d45c06, #5c8af6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+header p {
+  color: #cbd5e1;
+  margin-top: 6px;
+  font-size: 14px;
+}
+
+.container {
+  max-width: 1000px;
+  width: 90%;
+  margin: 50px auto;
+}
+
+.candidate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.candidate-card {
+  background: rgba(23, 8, 24, 0.906);
+  border-radius: 16px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 20px;
+  transition: 0.3s;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.candidate-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.6);
+}
+
+.candidate-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.candidate-info {
+  padding: 15px;
+}
+
+.candidate-info h3 {
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+.candidate-info p {
+  color: #94a3b8;
+  font-size: 14px;
+}
+
+button.vote-btn {
+  background: linear-gradient(90deg, #d45c06, #5c8af6);
+  border: none;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+button.vote-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #8b5cf6;
+}
+
+.results {
+  margin-top: 60px;
+  background: rgba(23, 8, 24, 0.906);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.results h2 {
+  margin-bottom: 10px;
+  background: linear-gradient(90deg, #8b5cf6, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.vote-counts {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 10px;
+}
+
+.count-box {
+  background: rgba(255, 255, 255, 0.07);
+  padding: 12px 25px;
+  border-radius: 8px;
+  color: #fff;
+}
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 22px;
+  }
+  .count-box {
+    font-size: 14px;
+  }
+}
